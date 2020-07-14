@@ -1,4 +1,4 @@
-Trong thời điểm kinh doanh đầy cạnh tranh như hiện nay, việc đầu tư đồng phục quán nhậu là điều vô cùng cần thiết. Bởi đồ vật ấy mang lại cho đơn vị kinh doanh rất nhiều lợi ích. 
+Trong thời điểm kinh doanh đầy cạnh tranh như hiện nay, việc đầu tư [đồng phục quán nhậu](https://github.com/dongphucbici/Dongphucquannhau/wiki/May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Nh%E1%BA%ADu-L%C3%A0-S%E1%BB%B1-%C4%90%E1%BA%A7u-T%C6%B0-C%E1%BA%A7n-Thi%E1%BA%BFt) là điều vô cùng cần thiết. Bởi đồ vật ấy mang lại cho đơn vị kinh doanh rất nhiều lợi ích. 
 
 ## May Đồng Phục Quán Nhậu Có Những Lợi Ích Gì?
 * Đồng phục quán nhậu nói riêng và các loại hình đồng phục công ty khác nói chung chính là bộ mặt của một thương hiệu, giúp khách hàng ấn tượng ngay từ cái nhìn đầu tiên. Từ đó nó góp phần thúc đẩy nhận thức của khách hàng về một dịch vụ chuyên nghiệp.
